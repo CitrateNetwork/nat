@@ -12,8 +12,8 @@ description = "The H-01 ablation harness: zone-partitioned vs equal-param dense 
 [dependencies]
 nat-train.workspace = true
 nat-candle.workspace = true
-candle-core = "0.8"
-candle-nn = "0.8"
+candle-core = "0.11"
+candle-nn = "0.11"
 thiserror.workspace = true
 
 [features]

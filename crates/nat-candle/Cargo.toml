@@ -18,8 +18,8 @@ nat-data.workspace = true
 # Used by the training loop to hash a step's provenance digest (NAT2-B-010),
 # reusing the workspace SHA-256 helper rather than pulling a second crypto dep.
 nat-provenance.workspace = true
-candle-core = "0.8"
-candle-nn = "0.8"
+candle-core = "0.11"
+candle-nn = "0.11"
 
 [features]
 # Opt-in GPU path (the DGX / L1 build, §5.1 of docs/DGX_HANDOFF.md). Off by
