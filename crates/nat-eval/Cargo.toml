@@ -20,4 +20,4 @@ nat-types.workspace = true
 # nat-candle does not depend on nat-eval.
 nat-candle.workspace = true
 nat-sidecar.workspace = true
-candle-core = "0.8"
+candle-core = "0.11"

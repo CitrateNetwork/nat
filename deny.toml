@@ -28,6 +28,7 @@ allow = [
     "BSD-2-Clause",    # zerocopy
     "Unicode-3.0",     # unicode-ident
     "ISC",             # libloading (candle-cuda's dynamic CUDA-library loader); permissive, OSI-approved
+    "Zlib",            # foldhash 0.2 (hashbrown 0.16 via safetensors 0.8, from candle 0.11); permissive, OSI-approved
 ]
 
 [bans]
